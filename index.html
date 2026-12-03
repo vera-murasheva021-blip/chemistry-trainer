@@ -300,6 +300,41 @@ footer{margin-top:30px;font-size:.8rem;color:var(--muted);text-align:center}
     <p class="eq">2FeCl3 + H2S => 2FeCl2 + S↓ + 2HCl</p>
     <p class="eq">FeCl3 + 3NaOH => Fe(OH)3↓ + 3NaCl | бурый осадок</p>
   </div></details>
+
+  <details class="th"><summary>Сероводород и магний: окислительно-восстановительные реакции</summary><div class="thb">
+    <div class="tip">Продукт окисления H<sub>2</sub>S зависит от количества кислорода: <b>избыток O<sub>2</sub> → SO<sub>2</sub></b> (S⁻² → S⁺⁴), <b>недостаток O<sub>2</sub> → S</b> (S⁻² → S⁰).</div>
+    <h4>Горение сероводорода</h4>
+    <p class="eq">2H2S + 3O2 ={изб. O2}> 2SO2 + 2H2O | S⁻² → S⁺⁴, восстановитель H2S</p>
+    <p class="eq">2H2S + O2 ={нед. O2}> 2S↓ + 2H2O | S⁻² → S⁰, выпадает жёлтая сера</p>
+    <h4>Магний в углекислом газе</h4>
+    <p class="eq">2Mg + CO2 ={t}> 2MgO + C | Mg⁰ → Mg⁺², C⁺⁴ → C⁰; магний горит даже в CO2</p>
+  </div></details>
+
+  <details class="th"><summary>Разложение нитратов</summary><div class="thb">
+    <h4>Схема: продукты зависят от металла</h4>
+    <div class="scheme">
+      <div class="sg"><div class="sa fm">M(NO3)x<small>(t)</small></div><div>
+        <div class="srow"><span class="sc">M = Na, K, Rb, Cs</span><span class="sp"><span class="fm">MNO2 + O2</span></span></div>
+        <div class="srow"><span class="sc">M = Li, щёлочноземельные, от Mg до Cu</span><span class="sp"><span class="fm">MxOy + NO2 + O2</span></span></div>
+        <div class="srow"><span class="sc">M = Hg, Ag</span><span class="sp"><span class="fm">M + NO2 + O2</span></span></div></div></div>
+    </div>
+    <h4>Примеры</h4>
+    <p class="eq">2NaNO3 ={t}> 2NaNO2 + O2↑ | Na, K, Rb, Cs → нитрит + O2</p>
+    <p class="eq">2KNO3 ={t}> 2KNO2 + O2↑</p>
+    <p class="eq">2Mg(NO3)2 ={t}> 2MgO + 4NO2↑ + O2↑ | оксид + NO2 + O2</p>
+    <p class="eq">4LiNO3 ={t}> 2Li2O + 4NO2↑ + O2↑</p>
+    <p class="eq">2Cu(NO3)2 ={t}> 2CuO + 4NO2↑ + O2↑</p>
+    <p class="eq">2AgNO3 ={t}> 2Ag + 2NO2↑ + O2↑ | Hg, Ag → металл + NO2 + O2</p>
+    <p class="eq">Hg(NO3)2 ={t}> Hg + 2NO2↑ + O2↑</p>
+    <h4>Нитрат и нитрит аммония</h4>
+    <p class="eq">NH4NO3 ={t}> N2O↑ + 2H2O | N⁻³ и N⁺⁵ → N⁺¹</p>
+    <p class="eq">NH4NO2 ={t}> N2↑ + 2H2O | N⁻³ и N⁺³ → N⁰</p>
+  </div></details>
+
+  <details class="th"><summary>Разложение карбонатов</summary><div class="thb">
+    <p class="eq">CaCO3 ={t}> CaO + CO2↑ | средняя соль → оксид + углекислый газ</p>
+    <p class="eq">Ca(HCO3)2 ={t}> CaCO3↓ + CO2↑ + H2O | кислая соль → средняя соль + CO2 + H2O</p>
+  </div></details>
 </section>
 
 <section class="sec" id="formulas">
@@ -449,8 +484,27 @@ const RX=[
 ['FeCl2 + Cl2 →','FeCl3',['FeCl4','Fe + Cl2','FeCl2 + HCl'],'Хлор окисляет Fe(II) до Fe(III).'],
 ['FeCl3 + KI →','FeCl2 + I2 + KCl',['FeI3 + KCl','Fe(OH)3 + KCl','FeCl2 + KIO3'],'Fe3+ окисляет I⁻ до иода.'],
 ['Cu + HCl (р-р) →','реакция не идёт',['CuCl2 + H2','CuCl + H2','CuCl2 + H2O'],'Медь стоит после водорода и кислоту-неокислитель не вытесняет.'],
-['Fe + H2SO4 (разб.) →','FeSO4 + H2',['Fe2(SO4)3 + H2','FeSO4 + SO2 + H2O','Fe2(SO4)3 + SO2 + H2O'],'Разбавленная серная кислота ведёт себя как HCl: железо до +2 и H2.']
+['Fe + H2SO4 (разб.) →','FeSO4 + H2',['Fe2(SO4)3 + H2','FeSO4 + SO2 + H2O','Fe2(SO4)3 + SO2 + H2O'],'Разбавленная серная кислота ведёт себя как HCl: железо до +2 и H2.'],
+['H2S + O2 (избыток) →','SO2 + H2O',['S + H2O','SO3 + H2O','H2SO4'],'При избытке кислорода S⁻² окисляется до S⁺⁴: 2H2S + 3O2 → 2SO2 + 2H2O.'],
+['H2S + O2 (недостаток) →','S + H2O',['SO2 + H2O','SO3 + H2O','H2SO3'],'При недостатке кислорода S⁻² окисляется до S⁰: 2H2S + O2 → 2S + 2H2O.'],
+['Mg + CO2 (t) →','MgO + C',['MgCO3','MgO + CO','Mg(OH)2 + C'],'Магний горит в углекислом газе: 2Mg + CO2 → 2MgO + C.']
 ];
+/* разложение солей: [реакция, ответ, неверные, уравнение, правило] */
+const DEC=[
+['NaNO3 (t) →','NaNO2 + O2',['Na2O + NO2 + O2','Na + NO2 + O2','NaOH + NO2'],'2NaNO3 ={t}> 2NaNO2 + O2↑','Нитраты Na, K, Rb, Cs разлагаются до нитрита и кислорода.'],
+['KNO3 (t) →','KNO2 + O2',['K2O + NO2 + O2','K + NO2 + O2','KOH + NO2'],'2KNO3 ={t}> 2KNO2 + O2↑','Нитраты Na, K, Rb, Cs разлагаются до нитрита и кислорода.'],
+['Mg(NO3)2 (t) →','MgO + NO2 + O2',['Mg(NO2)2 + O2','Mg + NO2 + O2','MgO + N2 + O2'],'2Mg(NO3)2 ={t}> 2MgO + 4NO2↑ + O2↑','Нитраты металлов от Mg до Cu (и Li, ЩЗМ) дают оксид, NO2 и O2.'],
+['LiNO3 (t) →','Li2O + NO2 + O2',['LiNO2 + O2','Li + NO2 + O2','Li2O + N2 + O2'],'4LiNO3 ={t}> 2Li2O + 4NO2↑ + O2↑','Литий, как и металлы от Mg до Cu, даёт оксид, NO2 и O2.'],
+['Cu(NO3)2 (t) →','CuO + NO2 + O2',['Cu(NO2)2 + O2','Cu + NO2 + O2','CuO + N2 + O2'],'2Cu(NO3)2 ={t}> 2CuO + 4NO2↑ + O2↑','Нитраты металлов от Mg до Cu дают оксид, NO2 и O2.'],
+['Zn(NO3)2 (t) →','ZnO + NO2 + O2',['Zn(NO2)2 + O2','Zn + NO2 + O2','ZnO + N2 + O2'],'2Zn(NO3)2 ={t}> 2ZnO + 4NO2↑ + O2↑','Нитраты металлов от Mg до Cu дают оксид, NO2 и O2.'],
+['AgNO3 (t) →','Ag + NO2 + O2',['AgNO2 + O2','Ag2O + NO2 + O2','Ag + N2 + O2'],'2AgNO3 ={t}> 2Ag + 2NO2↑ + O2↑','Нитраты Hg и Ag разлагаются до металла, NO2 и O2.'],
+['Hg(NO3)2 (t) →','Hg + NO2 + O2',['Hg(NO2)2 + O2','HgO + NO2 + O2','Hg + N2 + O2'],'Hg(NO3)2 ={t}> Hg + 2NO2↑ + O2↑','Нитраты Hg и Ag разлагаются до металла, NO2 и O2.'],
+['NH4NO3 (t) →','N2O + H2O',['N2 + H2O','NO + H2O','NH3 + NO2'],'NH4NO3 ={t}> N2O↑ + 2H2O','N⁻³ и N⁺⁵ сходятся к N⁺¹.'],
+['NH4NO2 (t) →','N2 + H2O',['N2O + H2O','NO + H2O','NH3 + O2'],'NH4NO2 ={t}> N2↑ + 2H2O','N⁻³ и N⁺³ сходятся к N⁰.'],
+['CaCO3 (t) →','CaO + CO2',['Ca + CO2 + O2','Ca(OH)2 + CO2','CaO + CO'],'CaCO3 ={t}> CaO + CO2↑','Карбонат разлагается на оксид металла и углекислый газ.'],
+['Ca(HCO3)2 (t) →','CaCO3 + CO2 + H2O',['CaO + CO2 + H2O','Ca(OH)2 + CO2','CaO + H2CO3'],'Ca(HCO3)2 ={t}> CaCO3↓ + CO2↑ + H2O','Кислая соль превращается в среднюю: выделяются CO2 и вода.']
+];
+function genDec(){const r=pick(DEC);const o=shuf([r[1],...r[2]]).map(x=>O(x,x));return {p:`Что получится при разложении?<small>${eqf(r[0].replace('→','=>')).replace('→','')} →</small>`,opts:o,ok:r[1],ex:`<div class="eqline">${eqf(r[3])}</div>${fm(r[4])}`}}
 /* кислоты */
 const MG={Li:'a',K:'a',Ba:'a',Ca:'a',Na:'a',Mg:'a',Al:'a',Zn:'a',Fe:'m',Ni:'m',Sn:'m',Pb:'m',Cu:'l',Hg:'l',Ag:'l',Pt:'n',Au:'n'};
 const ACID={'S-d':'H2SO4 (разб.)','S-c':'H2SO4 (конц.)','N-c':'HNO3 (конц.)','N-d':'HNO3 (разб.)','N-v':'HNO3 (оч. разб.)'};
@@ -547,7 +601,8 @@ const TR=[
   cheat:()=>GAS.map(g=>`<div><i class="sw" style="background:${HEX[g.c]}"></i><span>${fm(g.f)} · ${g.c}, ${g.s}</span></div>`).join('')},
  {id:'ox',name:'Оксиды',d:'Классифицируй оксиды или найди несолеобразующий.',modes:[['class','Классификация'],['odd','Найди несолеобразующий']],gen:genOx,
   cheat:()=>Object.keys(OXC).map(k=>`<div><span><b>${OXC[k]}:</b> ${OX.filter(x=>x[1]===k).map(x=>fm(x[0])).join(', ')}</span></div>`).join('')},
- {id:'rx',name:'Допиши реакцию',d:'Галогены в щелочах, несолеобразующие оксиды, железо с галогенами и кислотами.',gen:genRx},
+ {id:'rx',name:'Допиши реакцию',d:'Галогены в щелочах, несолеобразующие оксиды, железо с галогенами и кислотами, H2S и Mg с CO2.',gen:genRx},
+ {id:'dec',name:'Разложение солей',d:'Термическое разложение нитратов (по металлу), нитрата и нитрита аммония, карбонатов и гидрокарбонатов.',gen:genDec},
  {id:'ac',name:'Кислоты-окислители',d:'Какой продукт восстановления кислоты выделится: H2S, S, SO2, NO2, NO, N2O, N2 или NH4NO3?',gen:genAcid},
  {id:'calc',name:'Расчётные задачи',d:'Массовая доля, количество вещества, объём газа, выход реакции, простая стехиометрия.',gen:genCalc}
 ];
@@ -559,7 +614,7 @@ function show(id){cur=TR.find(t=>t.id===id);TR.forEach(t=>t.btn.setAttribute('ar
  $$('.chipbtn[data-m]',panel).forEach(b=>b.onclick=()=>{mode[id]=b.dataset.m;show(id)});
  runner($('#qbox'),()=>cur.gen(m))}
 show('prec');
-$('#examGo').onclick=()=>{const gens=[genPrec,genGas,()=>genOx(pick(['class','odd'])),genRx,genAcid,genCalc];runner($('#examBox'),()=>pick(gens)(),{total:10})};
+$('#examGo').onclick=()=>{const gens=[genPrec,genGas,()=>genOx(pick(['class','odd'])),genRx,genDec,genAcid,genCalc];runner($('#examBox'),()=>pick(gens)(),{total:10})};
 
 /* ---------- ряд активности и кислоты ---------- */
 let acA='S-c',acM='Cu';
